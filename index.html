@@ -1,255 +1,454 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lavkush Parashar | Portfolio</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lavkush | Portfolio</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-            font-family:'Poppins',sans-serif;
-        }
+<style>
 
-        body{
-            background:#0f172a;
-            color:white;
-        }
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
 
-        header{
-            padding:60px 10%;
-            text-align:center;
-            background:linear-gradient(135deg,#2563eb,#0f172a);
-        }
+body{
+background:#0f172a;
+color:white;
+}
 
-        header h1{
-            font-size:3rem;
-        }
+a{
+text-decoration:none;
+color:white;
+}
 
-        header p{
-            margin-top:15px;
-            color:#d1d5db;
-            font-size:1.1rem;
-        }
+header{
+width:100%;
+position:fixed;
+top:0;
+left:0;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(15,23,42,.8);
+backdrop-filter:blur(15px);
+z-index:100;
+}
 
-        .btn{
-            display:inline-block;
-            margin-top:25px;
-            padding:12px 25px;
-            border-radius:8px;
-            background:#2563eb;
-            color:white;
-            text-decoration:none;
-            transition:.3s;
-        }
+.logo{
+font-size:28px;
+font-weight:700;
+color:#38bdf8;
+}
 
-        .btn:hover{
-            background:#1d4ed8;
-        }
+nav a{
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
 
-        section{
-            width:90%;
-            max-width:1100px;
-            margin:auto;
-            padding:60px 0;
-        }
+nav a:hover{
+color:#38bdf8;
+}
 
-        h2{
-            margin-bottom:20px;
-            color:#60a5fa;
-        }
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:120px 8%;
+gap:50px;
+}
 
-        .card{
-            background:#1e293b;
-            padding:25px;
-            border-radius:12px;
-            margin-bottom:20px;
-        }
+.hero-text{
+flex:1;
+}
 
-        ul{
-            margin-left:20px;
-        }
+.hero-text h3{
+font-size:25px;
+color:#38bdf8;
+}
 
-        .skills{
-            display:flex;
-            flex-wrap:wrap;
-            gap:15px;
-        }
+.hero-text h1{
+font-size:60px;
+margin:15px 0;
+}
 
-        .skill{
-            background:#2563eb;
-            padding:10px 18px;
-            border-radius:20px;
-        }
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+color:#cbd5e1;
+margin-bottom:30px;
+}
 
-        .links{
-            display:flex;
-            gap:20px;
-            flex-wrap:wrap;
-        }
+.buttons{
+display:flex;
+gap:20px;
+}
 
-        .links a{
-            color:white;
-            text-decoration:none;
-            background:#2563eb;
-            padding:12px 20px;
-            border-radius:8px;
-            transition:.3s;
-        }
+.btn{
+padding:14px 28px;
+background:#38bdf8;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
 
-        .links a:hover{
-            background:#1d4ed8;
-        }
+.btn:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 25px rgba(56,189,248,.5);
+}
 
-        footer{
-            text-align:center;
-            padding:30px;
-            background:#111827;
-            color:#9ca3af;
-        }
-    </style>
+.btn-outline{
+background:transparent;
+border:2px solid #38bdf8;
+}
+
+.hero-image{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.circle{
+width:340px;
+height:340px;
+border-radius:50%;
+background:linear-gradient(135deg,#38bdf8,#7c3aed);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:130px;
+font-weight:bold;
+box-shadow:0 0 40px rgba(56,189,248,.5);
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+font-size:40px;
+margin-bottom:40px;
+text-align:center;
+color:#38bdf8;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:18px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1e293b;
+padding:20px;
+text-align:center;
+border-radius:15px;
+font-weight:600;
+transition:.3s;
+}
+
+.skill:hover{
+background:#38bdf8;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.project{
+background:#1e293b;
+padding:25px;
+border-radius:18px;
+transition:.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project h3{
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+.social{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.social a{
+background:#38bdf8;
+padding:15px 28px;
+border-radius:50px;
+transition:.3s;
+}
+
+.social a:hover{
+background:white;
+color:#0f172a;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#020617;
+color:#94a3b8;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+.buttons{
+justify-content:center;
+}
+
+.circle{
+width:260px;
+height:260px;
+font-size:90px;
+}
+
+}
+
+</style>
+
 </head>
-
 <body>
 
 <header>
 
-<h1>Hi 👋 I'm Lavkush Parashar</h1>
+<div class="logo">Lavkush</div>
 
-<p>
-Computer Science Engineering Student • Full Stack Developer • DSA Enthusiast
-</p>
+<nav>
 
-<a class="btn" href="https://github.com/Student-Lavkush" target="_blank">
-Visit GitHub
-</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</nav>
 
 </header>
 
-<section>
+<section class="hero">
 
-<h2>🚀 About Me</h2>
+<div class="hero-text">
 
-<div class="card">
+<h3>Hello 👋 I'm</h3>
 
-<ul>
+<h1>Lavkush</h1>
 
-<li>B.Tech in Computer Science & Engineering</li>
+<p>
 
-<li>ABES Engineering College, Ghaziabad</li>
+Computer Science Engineering Student passionate about
+Full Stack Development, Backend Engineering and
+Data Structures & Algorithms.
 
-<li>Passionate about Full Stack Development</li>
+Currently building MERN Stack projects while
+preparing for Software Engineering interviews.
 
-<li>Currently learning React.js, Node.js, Express.js & MongoDB</li>
+</p>
 
-<li>Practicing Data Structures & Algorithms regularly</li>
+<div class="buttons">
 
-<li>Goal: Become a Skilled Software Engineer</li>
+<a href="https://github.com/Student-Lavkush" class="btn">GitHub</a>
 
-</ul>
+<a href="https://www.linkedin.com/in/lavkush2804/" class="btn btn-outline">LinkedIn</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<div class="circle">
+L
+</div>
 
 </div>
 
 </section>
 
-<section>
+<section id="about">
 
-<h2>🛠 Tech Stack</h2>
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<div class="card">
+
+<h3>🎓 Education</h3>
+
+<p>
+
+B.Tech Computer Science Engineering
+
+ABES Engineering College
+
+Ghaziabad, India
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🚀 Career Goal</h3>
+
+<p>
+
+Become a Software Engineer by mastering
+Backend Development, Full Stack Development
+and Problem Solving.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💻 Interests</h3>
+
+<p>
+
+Web Development
+
+Backend Engineering
+
+REST APIs
+
+MongoDB
+
+React
+
+Node.js
+
+DSA
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Tech Stack</h2>
 
 <div class="skills">
 
-<span class="skill">C</span>
-
-<span class="skill">C++</span>
-
-<span class="skill">Java</span>
-
-<span class="skill">JavaScript</span>
-
-<span class="skill">HTML</span>
-
-<span class="skill">CSS</span>
-
-<span class="skill">React</span>
-
-<span class="skill">Node.js</span>
-
-<span class="skill">Express.js</span>
-
-<span class="skill">MongoDB</span>
-
-<span class="skill">Git</span>
-
-<span class="skill">GitHub</span>
-
-<span class="skill">VS Code</span>
-
-<span class="skill">Postman</span>
+<div class="skill">Java</div>
+<div class="skill">C++</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+<div class="skill">Node.js</div>
+<div class="skill">Express.js</div>
+<div class="skill">MongoDB</div>
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Tailwind CSS</div>
 
 </div>
 
 </section>
 
-<section>
+<section id="projects">
 
-<h2>💻 LeetCode</h2>
+<h2 class="title">Projects</h2>
 
-<div class="card">
+<div class="projects">
+
+<div class="project">
+
+<h3>🍔 Instant Foodie</h3>
 
 <p>
-I regularly solve Data Structures and Algorithms problems to improve my problem-solving skills and prepare for coding interviews.
+
+A Full Stack MERN Food Ordering Application
+featuring Authentication, Restaurants,
+Food Management, Cart, Orders and Favorites.
+
 </p>
 
-<br>
+</div>
 
-<a class="btn"
-href="https://leetcode.com/u/lavkush8107/"
-target="_blank">
-Visit My LeetCode Profile
-</a>
+<div class="project">
+
+<h3>💡 DSA Journey</h3>
+
+<p>
+
+Actively solving LeetCode problems to improve
+problem-solving skills and prepare for coding interviews.
+
+</p>
+
+</div>
 
 </div>
 
 </section>
 
-<section>
+<section id="contact">
 
-<h2>🌐 Connect With Me</h2>
+<h2 class="title">Connect With Me</h2>
 
-<div class="links">
+<div class="social">
 
 <a href="https://github.com/Student-Lavkush" target="_blank">
 GitHub
 </a>
 
+<a href="https://www.linkedin.com/in/lavkush2804/" target="_blank">
+LinkedIn
+</a>
+
 <a href="https://leetcode.com/u/lavkush8107/" target="_blank">
 LeetCode
 </a>
-
-<!-- Add your LinkedIn -->
-<!--
-<a href="https://linkedin.com/in/your-profile" target="_blank">
-LinkedIn
-</a>
--->
-
-</div>
-
-</section>
-
-<section>
-
-<h2>✨ Quote</h2>
-
-<div class="card">
-
-<h3>
-"Consistency beats intensity. Keep learning, keep building, and keep growing."
-</h3>
 
 </div>
 
@@ -257,7 +456,7 @@ LinkedIn
 
 <footer>
 
-© 2026 Lavkush Parashar • Built with ❤️ using HTML & CSS
+© 2026 Lavkush • Built with ❤️ using HTML & CSS
 
 </footer>
 
